@@ -77,7 +77,8 @@
     "prisma": "^5.7.0",
     "@vercel/analytics": "^1.1.0"
   },
+ {
   "engines": {
-    "node": "18.x || 20.x"
+    "node": "24.x"
   }
 }
